@@ -48,11 +48,11 @@ OPENCV_EXTRA_MODULES_PATH — Provide path of “modules” directory from the �
 5. Change values to following variables
 ```
 CUDA_FAST_MATH — true
-CUDA_ARCH_BIN — acording to [your GPU](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)
+CUDA_ARCH_BIN — acording to your GPU (https://en.wikipedia.org/wiki/CUDA#GPUs_supported)
 ```
 6. Click configure
 7. Click generate
-8. Build project with targets ALL_BUILD and INSTALL. You can use either Visual Studio 2019 or only the build tool
+8. Build project with targets `ALL_BUILD` and `INSTALL`. You can use either Visual Studio **2019** or only the build tool
 9. Check that you built cv2 correctly using following Python code
 ```python
 import cv2
